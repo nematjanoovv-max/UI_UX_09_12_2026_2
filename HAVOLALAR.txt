@@ -1,3 +1,3 @@
 GitHub (public): https://github.com/nematjanoovv-max/UI_UX_09_12_2026_2
-Vercel (sayt): https://ui-ux-09-12-2026-2.vercel.app
+Vercel (sayt): https://dori-info.vercel.app
 Render (API): https://dori-ocr-api.onrender.com
