@@ -15,6 +15,7 @@ Foydalanuvchi dori qutisi suratidan nomni o‘qiydi va tasdiqlangan katalogdan u
 
 ## Xavfsizlik va tibbiy talablar
 5 MB; JPEG/PNG/WEBP MIME+signature tekshiruvi. PDF/HEIC rad etiladi. Scan faylni saqlamaydi. Har bir dori API javobida majburiy disclaimer va manba/sana bo‘ladi. 60% dan past match dori nomini qaytarmaydi.
+Skan tarixi brauzer sessiyasi bo‘yicha ajratiladi: OCR scan va history so‘rovlari `X-Client-Id` UUID sarlavhasini talab qiladi. Rasm serverda saqlanmaydi.
 
 ## UI
 O‘zbek (lotin), mobilga mos, kamera, drag/drop, namuna sinovi, qidiruv, tarix, dark/light, uch darajali OCR natijasi va har bir natijada disclaimer.
