@@ -1,4 +1,5 @@
 from pathlib import Path
+from threading import current_thread
 from uuid import uuid4
 
 import pytest
@@ -42,6 +43,20 @@ async def test_ocr_matches_cyrillic_name_with_package_noise(client, monkeypatch)
     assert response.status_code == 200
     assert response.json()["drug"]["id"] == "paratsetamol"
     assert response.json()["tier"] == "HIGH"
+
+
+@pytest.mark.asyncio
+async def test_ocr_runs_outside_the_event_loop(client, monkeypatch):
+    worker_names = []
+    monkeypatch.setattr(
+        routes, "read_text", lambda _: worker_names.append(current_thread().name) or ""
+    )
+    response = await client.post(
+        "/api/v1/ocr/scan",
+        files={"file": ("sample.png", b"\x89PNG\r\n\x1a\ntest", "image/png")},
+    )
+    assert response.status_code == 200
+    assert worker_names and worker_names[0] != "MainThread"
 
 
 @pytest.mark.asyncio

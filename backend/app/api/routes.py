@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends, File, Header, HTTPException, Request, Up
 from ml.inference.ocr_pipeline import confidence, installed_languages, normalize, read_text, tier
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
+from starlette.concurrency import run_in_threadpool
 
 from app.core.rate_limit import limiter
 from app.db.session import get_session
@@ -57,7 +58,7 @@ async def scan(
     session: AsyncSession = Depends(get_session),
 ):
     data = await validate_upload(file)
-    text = read_text(data)
+    text = await run_in_threadpool(read_text, data)
     matches = await find_matches(session, text) if text else []
     drug, score = matches[0] if matches else (None, 0)
     level = tier(score)

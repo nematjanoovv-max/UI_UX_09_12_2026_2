@@ -1,5 +1,6 @@
 import re
 import unicodedata
+from functools import lru_cache
 
 try:
     from rapidfuzz import fuzz
@@ -101,6 +102,7 @@ def read_text(image_bytes: bytes) -> str:
     return " ".join(dict.fromkeys(lines))
 
 
+@lru_cache(maxsize=1)
 def installed_languages() -> list[str]:
     import pytesseract
 
