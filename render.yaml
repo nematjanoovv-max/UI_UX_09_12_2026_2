@@ -3,7 +3,8 @@ services:
     name: dori-ocr-api
     plan: free
     runtime: docker
-    dockerfilePath: ./backend/Dockerfile
+    dockerfilePath: ./Dockerfile
+    region: singapore
     healthCheckPath: /api/v1/health
     autoDeploy: true
     envVars:
