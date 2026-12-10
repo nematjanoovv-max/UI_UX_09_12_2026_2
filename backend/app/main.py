@@ -10,14 +10,17 @@ from slowapi.errors import RateLimitExceeded
 from app.api.routes import router
 from app.core.config import settings
 from app.core.rate_limit import limiter
-from app.db.session import engine
+from app.db.session import SessionLocal, engine
 from app.models.drug import Base
+from app.services.catalog import seed
 
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
+    async with SessionLocal() as session:
+        await seed(session)
     yield
     await engine.dispose()
 

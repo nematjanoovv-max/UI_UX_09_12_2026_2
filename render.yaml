@@ -1,11 +1,11 @@
 services:
   - type: web
     name: dori-ocr-api
+    plan: free
     runtime: docker
     dockerfilePath: ./backend/Dockerfile
     healthCheckPath: /api/v1/health
+    autoDeploy: true
     envVars:
-      - key: DATABASE_URL
-        sync: false
       - key: FRONTEND_ORIGIN
-        sync: false
+        value: "*"

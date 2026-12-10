@@ -16,7 +16,7 @@ Mobilga mos, o‘zbek tilidagi dori qutisi OCR ilovasi. Rasm ichidagi nom Tesser
 2. Tesseract va rus/ingliz til paketlarini o‘rnating.
 3. Backend: `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload`.
 4. Boshqa terminalda: `cd frontend && npm install && npm run dev`.
-5. Katalog uchun `POST /api/v1/drugs/seed` chaqiring.
+5. Backend ishga tushganda 60 ta katalog yozuvi avtomatik yuklanadi.
 
 Docker uchun loyiha ildizida `docker compose up --build` ishlating.
 
