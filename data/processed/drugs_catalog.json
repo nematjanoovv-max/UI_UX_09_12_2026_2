@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "trimol",
+    "name": "Trimol",
+    "alt_names": [
+      "trimol",
+      "Trиmol",
+      "Trimol"
+    ],
+    "active_ingredient": "paracetamol + tramadol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Trimol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "sitramon",
+    "name": "Sitramon",
+    "alt_names": [
+      "sitramon",
+      "Sиtramon",
+      "Sitrаmon"
+    ],
+    "active_ingredient": "acetylsalicylic acid + paracetamol + caffeine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Sitramon%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "nimesil",
+    "name": "Nimesil",
+    "alt_names": [
+      "nimesil",
+      "Nиmesиl",
+      "Nimesil"
+    ],
+    "active_ingredient": "nimesulide",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Nimesil%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "analgin",
+    "name": "Analgin",
+    "alt_names": [
+      "analgin",
+      "Analgиn",
+      "Anаlgin"
+    ],
+    "active_ingredient": "metamizole",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Analgin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "paratsetamol",
+    "name": "Paratsetamol",
+    "alt_names": [
+      "paratsetamol",
+      "Paratsetamol",
+      "Pаrаtsetаmol"
+    ],
+    "active_ingredient": "paracetamol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Paratsetamol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "ibuprofen",
+    "name": "Ibuprofen",
+    "alt_names": [
+      "ibuprofen",
+      "Ibuprofen"
+    ],
+    "active_ingredient": "ibuprofen",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Ibuprofen%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "nurofen",
+    "name": "Nurofen",
+    "alt_names": [
+      "nurofen",
+      "Nurofen"
+    ],
+    "active_ingredient": "ibuprofen",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Nurofen%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "amoksitsillin",
+    "name": "Amoksitsillin",
+    "alt_names": [
+      "amoksitsillin",
+      "Amoksиtsиllиn",
+      "Amoksitsillin"
+    ],
+    "active_ingredient": "amoxicillin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Amoksitsillin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "noshpa",
+    "name": "Noshpa",
+    "alt_names": [
+      "noshpa",
+      "Noshpa",
+      "Noshpа"
+    ],
+    "active_ingredient": "drotaverine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Noshpa%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "loratadin",
+    "name": "Loratadin",
+    "alt_names": [
+      "loratadin",
+      "Loratadиn",
+      "Lorаtаdin"
+    ],
+    "active_ingredient": "loratadine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Loratadin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "cetirizin",
+    "name": "Cetirizin",
+    "alt_names": [
+      "cetirizin",
+      "Cetиrиzиn",
+      "Cetirizin"
+    ],
+    "active_ingredient": "cetirizine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Cetirizin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "omeprazol",
+    "name": "Omeprazol",
+    "alt_names": [
+      "omeprazol",
+      "Omeprazol",
+      "Omeprаzol"
+    ],
+    "active_ingredient": "omeprazole",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Omeprazol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirin",
+    "alt_names": [
+      "aspirin",
+      "Aspиrиn",
+      "Aspirin"
+    ],
+    "active_ingredient": "acetylsalicylic acid",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Aspirin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "azitromitsin",
+    "name": "Azitromitsin",
+    "alt_names": [
+      "azitromitsin",
+      "Azиtromиtsиn",
+      "Azitromitsin"
+    ],
+    "active_ingredient": "azithromycin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Azitromitsin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "alt_names": [
+      "metformin",
+      "Metformиn",
+      "Metformin"
+    ],
+    "active_ingredient": "metformin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Metformin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "loperamid",
+    "name": "Loperamid",
+    "alt_names": [
+      "loperamid",
+      "Loperamиd",
+      "Loperаmid"
+    ],
+    "active_ingredient": "loperamide",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Loperamid%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "validol",
+    "name": "Validol",
+    "alt_names": [
+      "validol",
+      "Valиdol",
+      "Vаlidol"
+    ],
+    "active_ingredient": "menthol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Validol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "furatsilin",
+    "name": "Furatsilin",
+    "alt_names": [
+      "furatsilin",
+      "Furatsиlиn",
+      "Furаtsilin"
+    ],
+    "active_ingredient": "nitrofural",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Furatsilin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "klaritromitsin",
+    "name": "Klaritromitsin",
+    "alt_names": [
+      "klaritromitsin",
+      "Klarиtromиtsиn",
+      "Klаritromitsin"
+    ],
+    "active_ingredient": "clarithromycin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Klaritromitsin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "diklofenak",
+    "name": "Diklofenak",
+    "alt_names": [
+      "diklofenak",
+      "Dиklofenak",
+      "Diklofenаk"
+    ],
+    "active_ingredient": "diclofenac",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Diklofenak%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "ketorol",
+    "name": "Ketorol",
+    "alt_names": [
+      "ketorol",
+      "Ketorol"
+    ],
+    "active_ingredient": "ketorolac",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Ketorol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "ambroksol",
+    "name": "Ambroksol",
+    "alt_names": [
+      "ambroksol",
+      "Ambroksol"
+    ],
+    "active_ingredient": "ambroxol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Ambroksol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "bromgeksin",
+    "name": "Bromgeksin",
+    "alt_names": [
+      "bromgeksin",
+      "Bromgeksиn",
+      "Bromgeksin"
+    ],
+    "active_ingredient": "bromhexine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Bromgeksin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "mukaltin",
+    "name": "Mukaltin",
+    "alt_names": [
+      "mukaltin",
+      "Mukaltиn",
+      "Mukаltin"
+    ],
+    "active_ingredient": "althaea extract",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Mukaltin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "faringosept",
+    "name": "Faringosept",
+    "alt_names": [
+      "faringosept",
+      "Farиngosept",
+      "Fаringosept"
+    ],
+    "active_ingredient": "ambazone",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Faringosept%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "enterofuril",
+    "name": "Enterofuril",
+    "alt_names": [
+      "enterofuril",
+      "Enterofurиl",
+      "Enterofuril"
+    ],
+    "active_ingredient": "nifuroxazide",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Enterofuril%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "smekta",
+    "name": "Smekta",
+    "alt_names": [
+      "smekta",
+      "Smekta",
+      "Smektа"
+    ],
+    "active_ingredient": "diosmectite",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Smekta%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "regidron",
+    "name": "Regidron",
+    "alt_names": [
+      "regidron",
+      "Regиdron",
+      "Regidron"
+    ],
+    "active_ingredient": "electrolytes",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Regidron%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "mezim",
+    "name": "Mezim",
+    "alt_names": [
+      "mezim",
+      "Mezиm",
+      "Mezim"
+    ],
+    "active_ingredient": "pancreatin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Mezim%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "festal",
+    "name": "Festal",
+    "alt_names": [
+      "festal",
+      "Festal",
+      "Festаl"
+    ],
+    "active_ingredient": "pancreatin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Festal%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "essentiale",
+    "name": "Essentiale",
+    "alt_names": [
+      "essentiale",
+      "Essentиale",
+      "Essentiаle"
+    ],
+    "active_ingredient": "phospholipids",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Essentiale%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "karsil",
+    "name": "Karsil",
+    "alt_names": [
+      "karsil",
+      "Karsиl",
+      "Kаrsil"
+    ],
+    "active_ingredient": "silymarin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Karsil%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "magne-b6",
+    "name": "Magne B6",
+    "alt_names": [
+      "magne b6",
+      "Magne B6",
+      "Mаgne B6"
+    ],
+    "active_ingredient": "magnesium + pyridoxine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Magne%20B6%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "no-spa",
+    "name": "No-Spa",
+    "alt_names": [
+      "no-spa",
+      "No-Spa",
+      "No-Spа"
+    ],
+    "active_ingredient": "drotaverine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22No-Spa%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "suprastin",
+    "name": "Suprastin",
+    "alt_names": [
+      "suprastin",
+      "Suprastиn",
+      "Suprаstin"
+    ],
+    "active_ingredient": "chloropyramine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Suprastin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "diazolin",
+    "name": "Diazolin",
+    "alt_names": [
+      "diazolin",
+      "Dиazolиn",
+      "Diаzolin"
+    ],
+    "active_ingredient": "mebhydrolin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Diazolin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "tavegil",
+    "name": "Tavegil",
+    "alt_names": [
+      "tavegil",
+      "Tavegиl",
+      "Tаvegil"
+    ],
+    "active_ingredient": "clemastine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Tavegil%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "acyclovir",
+    "name": "Acyclovir",
+    "alt_names": [
+      "acyclovir",
+      "Acyclovиr",
+      "Acyclovir"
+    ],
+    "active_ingredient": "acyclovir",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Acyclovir%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "zovirax",
+    "name": "Zovirax",
+    "alt_names": [
+      "zovirax",
+      "Zovиrax",
+      "Zovirаx"
+    ],
+    "active_ingredient": "acyclovir",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Zovirax%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "flukonazol",
+    "name": "Flukonazol",
+    "alt_names": [
+      "flukonazol",
+      "Flukonazol",
+      "Flukonаzol"
+    ],
+    "active_ingredient": "fluconazole",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Flukonazol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "nistatin",
+    "name": "Nistatin",
+    "alt_names": [
+      "nistatin",
+      "Nиstatиn",
+      "Nistаtin"
+    ],
+    "active_ingredient": "nystatin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Nistatin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "klotrimazol",
+    "name": "Klotrimazol",
+    "alt_names": [
+      "klotrimazol",
+      "Klotrиmazol",
+      "Klotrimаzol"
+    ],
+    "active_ingredient": "clotrimazole",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Klotrimazol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "furadonin",
+    "name": "Furadonin",
+    "alt_names": [
+      "furadonin",
+      "Furadonиn",
+      "Furаdonin"
+    ],
+    "active_ingredient": "nitrofurantoin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Furadonin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "tsiprofloksatsin",
+    "name": "Tsiprofloksatsin",
+    "alt_names": [
+      "tsiprofloksatsin",
+      "Tsиprofloksatsиn",
+      "Tsiprofloksаtsin"
+    ],
+    "active_ingredient": "ciprofloxacin",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Tsiprofloksatsin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "seftriakson",
+    "name": "Seftriakson",
+    "alt_names": [
+      "seftriakson",
+      "Seftrиakson",
+      "Seftriаkson"
+    ],
+    "active_ingredient": "ceftriaxone",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Seftriakson%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "sefiksim",
+    "name": "Sefiksim",
+    "alt_names": [
+      "sefiksim",
+      "Sefиksиm",
+      "Sefiksim"
+    ],
+    "active_ingredient": "cefixime",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Sefiksim%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "lazolvan",
+    "name": "Lazolvan",
+    "alt_names": [
+      "lazolvan",
+      "Lazolvan",
+      "Lаzolvаn"
+    ],
+    "active_ingredient": "ambroxol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Lazolvan%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "acc",
+    "name": "ACC",
+    "alt_names": [
+      "acc",
+      "ACC"
+    ],
+    "active_ingredient": "acetylcysteine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ACC%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "kodelak",
+    "name": "Kodelak",
+    "alt_names": [
+      "kodelak",
+      "Kodelak",
+      "Kodelаk"
+    ],
+    "active_ingredient": "butamirate",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Kodelak%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "theraflu",
+    "name": "Theraflu",
+    "alt_names": [
+      "theraflu",
+      "Theraflu",
+      "Therаflu"
+    ],
+    "active_ingredient": "paracetamol + phenylephrine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Theraflu%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "coldrex",
+    "name": "Coldrex",
+    "alt_names": [
+      "coldrex",
+      "Coldrex"
+    ],
+    "active_ingredient": "paracetamol + phenylephrine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Coldrex%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "grippostad",
+    "name": "Grippostad",
+    "alt_names": [
+      "grippostad",
+      "Grиppostad",
+      "Grippostаd"
+    ],
+    "active_ingredient": "paracetamol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Grippostad%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "dexpantenol",
+    "name": "Dexpantenol",
+    "alt_names": [
+      "dexpantenol",
+      "Dexpantenol",
+      "Dexpаntenol"
+    ],
+    "active_ingredient": "dexpanthenol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Dexpantenol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "panthenol",
+    "name": "Panthenol",
+    "alt_names": [
+      "panthenol",
+      "Panthenol",
+      "Pаnthenol"
+    ],
+    "active_ingredient": "dexpanthenol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Panthenol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "levomekol",
+    "name": "Levomekol",
+    "alt_names": [
+      "levomekol",
+      "Levomekol"
+    ],
+    "active_ingredient": "chloramphenicol + methyluracil",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Levomekol%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "betadin",
+    "name": "Betadin",
+    "alt_names": [
+      "betadin",
+      "Betadиn",
+      "Betаdin"
+    ],
+    "active_ingredient": "povidone-iodine",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Betadin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "xylometazolin",
+    "name": "Xylometazolin",
+    "alt_names": [
+      "xylometazolin",
+      "Xylometazolиn",
+      "Xylometаzolin"
+    ],
+    "active_ingredient": "xylometazoline",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Xylometazolin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "nazivin",
+    "name": "Nazivin",
+    "alt_names": [
+      "nazivin",
+      "Nazиvиn",
+      "Nаzivin"
+    ],
+    "active_ingredient": "oxymetazoline",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Nazivin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "otrivin",
+    "name": "Otrivin",
+    "alt_names": [
+      "otrivin",
+      "Otrиvиn",
+      "Otrivin"
+    ],
+    "active_ingredient": "xylometazoline",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Otrivin%22",
+    "last_verified_at": "2026-12-10"
+  },
+  {
+    "id": "validolum",
+    "name": "Validolum",
+    "alt_names": [
+      "validolum",
+      "Valиdolum",
+      "Vаlidolum"
+    ],
+    "active_ingredient": "menthol",
+    "pharmacological_group": "Farmakologik guruhi mahsulot yo‘riqnomasida ko‘rsatiladi",
+    "general_indications": "Qo‘llanish maqsadi mahsulotning rasmiy yo‘riqnomasiga bog‘liq. Mutaxassis bilan maslahatlashing.",
+    "contraindications_summary": "Qarshi ko‘rsatmalar uchun qadoqdagi rasmiy yo‘riqnomani o‘qing.",
+    "storage_conditions": "Qadoqdagi rasmiy yo‘riqnomada ko‘rsatilgan sharoitda saqlang.",
+    "source_name": "OpenFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Validolum%22",
+    "last_verified_at": "2026-12-10"
+  }
+]
