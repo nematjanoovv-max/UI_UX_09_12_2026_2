@@ -11,4 +11,17 @@ declare module 'lucide-react' {
   export const X: Icon
   export const Pill: Icon
   export const ArrowUpRight: Icon
+  export const ArrowRight: Icon
+  export const Check: Icon
+  export const CheckCircle2: Icon
+  export const ChevronRight: Icon
+  export const Clock3: Icon
+  export const FileImage: Icon
+  export const FlaskConical: Icon
+  export const ImagePlus: Icon
+  export const LoaderCircle: Icon
+  export const LockKeyhole: Icon
+  export const ShieldAlert: Icon
+  export const Sparkles: Icon
+  export const Upload: Icon
 }
