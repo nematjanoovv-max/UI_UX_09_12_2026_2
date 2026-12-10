@@ -6,7 +6,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.drug import Drug
 
-CATALOG = Path(__file__).resolve().parents[3] / "data/processed/drugs_catalog.json"
+_catalog_candidates = [
+    Path(__file__).resolve().parents[3] / "data/processed/drugs_catalog.json",
+    Path(__file__).resolve().parents[2] / "data/processed/drugs_catalog.json",
+]
+CATALOG = next((path for path in _catalog_candidates if path.is_file()), _catalog_candidates[0])
 
 
 def entries() -> list[dict]:
