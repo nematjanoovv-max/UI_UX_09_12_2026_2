@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+from ml.inference.ocr_pipeline import confidence, normalize
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -29,42 +30,30 @@ async def seed(session: AsyncSession) -> int:
 
 
 async def find_matches(session: AsyncSession, text: str) -> list[tuple[Drug, int]]:
-    try:
-        from rapidfuzz import fuzz, process
-    except ImportError:
-        from difflib import SequenceMatcher
+    query = normalize(text)
+    if not query:
+        return []
 
-        class _Fallback:
-            @staticmethod
-            def WRatio(left: str, right: str) -> int:
-                return round(100 * SequenceMatcher(None, left, right).ratio())
-
-        fuzz = _Fallback()
-
-        class _ProcessFallback:
-            @staticmethod
-            def extract(query, choices, scorer, limit, score_cutoff):
-                ranked = [
-                    (choice, scorer(query, choice), index) for index, choice in enumerate(choices)
-                ]
-                return [
-                    row
-                    for row in sorted(ranked, key=lambda row: row[1], reverse=True)[:limit]
-                    if row[1] >= score_cutoff
-                ]
-
-        process = _ProcessFallback()
     drugs = list((await session.scalars(select(Drug))).all())
-    names = {drug.name: drug for drug in drugs}
+    ranked: list[tuple[Drug, int]] = []
+    query_tokens = query.split()
     for drug in drugs:
-        for alias in drug.alt_names:
-            names[alias] = drug
-    matches = process.extract(text, names.keys(), scorer=fuzz.WRatio, limit=5, score_cutoff=40)
-    result = []
-    seen = set()
-    for name, score, _ in matches:
-        drug = names[name]
-        if drug.id not in seen:
-            result.append((drug, int(score)))
-            seen.add(drug.id)
-    return result
+        labels = [drug.name, *drug.alt_names]
+        normalized_labels = [normalize(label) for label in labels]
+        score = max((confidence(query, label) for label in normalized_labels if label), default=0)
+
+        # Quti matnida ko‘p so‘z bo‘ladi. Nomni shu matndagi ketma-ket so‘zlar
+        # ichidan ham qidirish OCR shovqinining ta’sirini kamaytiradi.
+        if len(query_tokens) > 1:
+            for width in range(1, min(4, len(query_tokens)) + 1):
+                for start in range(len(query_tokens) - width + 1):
+                    phrase = " ".join(query_tokens[start : start + width])
+                    score = max(
+                        score,
+                        *(confidence(phrase, label) for label in normalized_labels if label),
+                    )
+
+        ranked.append((drug, int(score)))
+
+    ranked.sort(key=lambda row: (-row[1], row[0].name.casefold()))
+    return [(drug, score) for drug, score in ranked[:5] if score >= 40]

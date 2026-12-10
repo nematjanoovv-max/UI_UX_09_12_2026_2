@@ -13,8 +13,50 @@ except ImportError:  # Local lightweight fallback; deployment installs RapidFuzz
 
     fuzz = _FuzzFallback()
 
-STOP_WORDS = re.compile(r"\b(tablet|таблетки|capsules|капсулы|mg|мг|g|г|№\s*\d+)\b", re.I)
-CYR_TO_LAT = str.maketrans({"а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"yo","ж":"j","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"x","ц":"ts","ч":"ch","ш":"sh","щ":"shch","ы":"y","э":"e","ю":"yu","я":"ya"})
+CYR_TO_LAT = str.maketrans(
+    {
+        "а": "a",
+        "б": "b",
+        "в": "v",
+        "г": "g",
+        "д": "d",
+        "е": "e",
+        "ё": "yo",
+        "ж": "j",
+        "з": "z",
+        "и": "i",
+        "й": "y",
+        "к": "k",
+        "л": "l",
+        "м": "m",
+        "н": "n",
+        "о": "o",
+        "п": "p",
+        "р": "r",
+        "с": "s",
+        "т": "t",
+        "у": "u",
+        "ф": "f",
+        "х": "x",
+        "ц": "ts",
+        "ч": "ch",
+        "ш": "sh",
+        "щ": "shch",
+        "ы": "y",
+        "э": "e",
+        "ю": "yu",
+        "я": "ya",
+        "ў": "o",
+        "қ": "q",
+        "ғ": "g",
+        "ҳ": "h",
+    }
+)
+STOP_WORDS = re.compile(
+    r"\b(tablet(?:ki)?|tablets?|капсул(?:а|ы)?|kapsul(?:a|y)?|"
+    r"таблетк(?:а|и)?|мг|mg|milligram(?:m)?|g|г|№\s*\d+)\b",
+    re.IGNORECASE,
+)
 
 
 def normalize(text: str) -> str:
@@ -37,10 +79,25 @@ def read_text(image_bytes: bytes) -> str:
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     gray = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8)).apply(gray)
     gray = cv2.bilateralFilter(gray, 5, 50, 50)
-    binary = cv2.adaptiveThreshold(gray, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY, 31, 11)
-    details = pytesseract.image_to_data(binary, lang="rus+eng", output_type=pytesseract.Output.DICT)
-    ranked = sorted(range(len(details["text"])), key=lambda i: (details["height"][i], float(details["conf"][i]) if details["conf"][i] != "-1" else 0), reverse=True)
-    lines = [details["text"][i].strip() for i in ranked if details["text"][i].strip() and int(float(details["conf"][i])) >= 20]
+    binary = cv2.adaptiveThreshold(
+        gray, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY, 31, 11
+    )
+    details = pytesseract.image_to_data(
+        binary, lang="rus+eng", output_type=pytesseract.Output.DICT
+    )
+    ranked = sorted(
+        range(len(details["text"])),
+        key=lambda i: (
+            details["height"][i],
+            float(details["conf"][i]) if details["conf"][i] != "-1" else 0,
+        ),
+        reverse=True,
+    )
+    lines = [
+        details["text"][i].strip()
+        for i in ranked
+        if details["text"][i].strip() and int(float(details["conf"][i])) >= 20
+    ]
     return " ".join(dict.fromkeys(lines))
 
 

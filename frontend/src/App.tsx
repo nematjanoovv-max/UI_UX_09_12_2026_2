@@ -11,6 +11,16 @@ const API = import.meta.env.VITE_API_URL ?? 'http://localhost:8000'
 const DISCLAIMER = 'Ushbu ma’lumot faqat umumiy tanishish uchun. Shifokor yoki farmatsevt maslahati o‘rnini bosmaydi.'
 const QUICK_SEARCHES = ['Paratsetamol', 'Ibuprofen', 'Loratadin', 'Noshpa']
 const MAX_FILE_SIZE = 5 * 1024 * 1024
+const CLIENT_ID_KEY = 'dori-client-id-v1'
+
+function getClientId() {
+  let clientId = localStorage.getItem(CLIENT_ID_KEY)
+  if (!clientId) {
+    clientId = crypto.randomUUID()
+    localStorage.setItem(CLIENT_ID_KEY, clientId)
+  }
+  return clientId
+}
 
 type Drug = {
   id: string; name: string; active_ingredient: string; pharmacological_group: string
@@ -110,7 +120,11 @@ export default function App() {
       const optimized = await compressImage(file)
       const body = new FormData(); body.append('file', optimized, 'dori-qutisi.jpg')
       setScanPhase('read')
-      const response = await fetch(`${API}/api/v1/ocr/scan`, { method: 'POST', body })
+      const response = await fetch(`${API}/api/v1/ocr/scan`, {
+        method: 'POST',
+        headers: { 'X-Client-Id': getClientId() },
+        body,
+      })
       if (!response.ok) {
         const payload = await response.json().catch(() => null) as { detail?: string } | null
         if (response.status === 503 || response.status === 502) throw new Error('Server uyg‘onmoqda. Bir oz kutib, yana urinib ko‘ring.')
@@ -130,7 +144,9 @@ export default function App() {
   async function openHistory() {
     setHistoryOpen(true)
     try {
-      const response = await fetch(`${API}/api/v1/history`)
+      const response = await fetch(`${API}/api/v1/history`, {
+        headers: { 'X-Client-Id': getClientId() },
+      })
       if (!response.ok) throw new Error('Tarixni yuklab bo‘lmadi.')
       setHistoryRows(await response.json() as ScanHistory[])
     } catch { toast.error('Skan tarixini hozir yuklab bo‘lmadi.') }

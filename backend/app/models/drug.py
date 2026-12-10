@@ -28,3 +28,4 @@ class ScanHistory(Base):
     drug_id: Mapped[str | None] = mapped_column(String(100), nullable=True)
     confidence: Mapped[int] = mapped_column(default=0)
     created_at: Mapped[str] = mapped_column(String(32))
+    client_id: Mapped[str | None] = mapped_column(String(36), nullable=True, index=True)

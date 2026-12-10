@@ -1,11 +1,12 @@
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
+from uuid import UUID
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
-from fastapi import APIRouter, Depends, File, HTTPException, Request, UploadFile
-from ml.inference.ocr_pipeline import installed_languages, read_text, tier
+from fastapi import APIRouter, Depends, File, Header, HTTPException, Request, UploadFile
+from ml.inference.ocr_pipeline import confidence, installed_languages, normalize, read_text, tier
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -50,7 +51,10 @@ async def validate_upload(file: UploadFile) -> bytes:
 @router.post("/ocr/scan")
 @limiter.limit("20/minute")
 async def scan(
-    request: Request, file: UploadFile = File(...), session: AsyncSession = Depends(get_session)
+    request: Request,
+    file: UploadFile = File(...),
+    client_id: UUID = Header(alias="X-Client-Id"),
+    session: AsyncSession = Depends(get_session),
 ):
     data = await validate_upload(file)
     text = read_text(data)
@@ -63,6 +67,7 @@ async def scan(
         drug_id=drug.id if safe_drug else None,
         confidence=score,
         created_at=datetime.now(UTC).isoformat(),
+        client_id=str(client_id),
     )
     session.add(history)
     await session.commit()
@@ -89,14 +94,29 @@ async def confirm(drug_id: str, session: AsyncSession = Depends(get_session)):
 @router.get("/drugs", response_model=list[DrugOut])
 async def drugs(q: str = "", session: AsyncSession = Depends(get_session)):
     rows = list((await session.scalars(select(Drug).order_by(Drug.name))).all())
-    query = q.casefold().strip()
-    return [
-        d
-        for d in rows
-        if not query
-        or query in d.name.casefold()
-        or any(query in n.casefold() for n in d.alt_names)
-    ][:100]
+    query = normalize(q)
+    if not query:
+        return rows[:100] if not q.strip() else []
+
+    ranked: list[tuple[Drug, int]] = []
+    for drug in rows:
+        fields = [drug.name, *drug.alt_names, drug.active_ingredient]
+        normalized_fields = [normalize(value) for value in fields]
+        direct = [
+            100 if query == value else 92 if value.startswith(query) else 85
+            for value in normalized_fields
+            if value and query in value
+        ]
+        fuzzy = max(
+            (confidence(query, value) for value in normalized_fields if value),
+            default=0,
+        )
+        score = max(direct, default=fuzzy)
+        if score >= 58:
+            ranked.append((drug, score))
+
+    ranked.sort(key=lambda item: (-item[1], item[0].name.casefold()))
+    return [drug for drug, _ in ranked[:100]]
 
 
 @router.get("/drugs/{drug_id}", response_model=DrugOut)
@@ -113,6 +133,14 @@ async def seed_drugs(session: AsyncSession = Depends(get_session)):
 
 
 @router.get("/history")
-async def history(session: AsyncSession = Depends(get_session)):
-    rows = await session.scalars(select(ScanHistory).order_by(ScanHistory.id.desc()).limit(50))
+async def history(
+    client_id: UUID = Header(alias="X-Client-Id"),
+    session: AsyncSession = Depends(get_session),
+):
+    rows = await session.scalars(
+        select(ScanHistory)
+        .where(ScanHistory.client_id == str(client_id))
+        .order_by(ScanHistory.id.desc())
+        .limit(50)
+    )
     return list(rows.all())
